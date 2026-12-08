@@ -169,6 +169,11 @@ code {
 .btn--primary:hover { background: var(--accent); color: #fff; }
 [data-theme="dark"] .btn--primary:hover { color: #0f1013; }
 
+.btn--accent { background: var(--accent); color: #fff; box-shadow: 0 6px 18px -8px var(--accent-glow); }
+.btn--accent:hover { background: var(--ink); color: var(--bg); }
+[data-theme="dark"] .btn--accent { color: #0f1013; }
+[data-theme="dark"] .btn--accent:hover { color: var(--bg); }
+
 .btn--ghost { border-color: var(--line-strong); color: var(--ink); background: var(--bg-elev); }
 .btn--ghost:hover { border-color: var(--ink); }
 
