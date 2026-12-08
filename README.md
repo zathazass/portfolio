@@ -20,7 +20,7 @@ python3 -m http.server 8000
 index.html                     Milestones · Experience · Work · Skills · Contact
 assets/css/styles.css          Design tokens (light + dark) and components (also copied to zathazass.github.io)
 assets/js/main.js              Theme toggle, mobile menu, scroll-spy, reveal, live tenure, copy-email
-assets/img/profile.{webp,jpg}  Portrait, 840×907 (matches the 1 : 1.08 frame)
+assets/img/profile.{webp,png}  Portrait cut-out (transparent), 840×907, matches the 1 : 1.08 frame
 assets/img/og-profile.jpg      Square crop used for link previews (LinkedIn, WhatsApp, Slack)
 assets/img/favicon.svg
 assets/docs/Sathananthan_A_Resume.pdf

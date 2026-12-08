@@ -23,9 +23,6 @@
   --lime: #c5f06a;
   --highlight: rgba(197, 240, 106, 0.75);
 
-  --portrait-a: #dcefe5;
-  --portrait-b: #eef6d6;
-
   --invert-bg: #15161a;
   --invert-ink: #f4f4f1;
   --invert-muted: #a5a7b0;
@@ -66,9 +63,6 @@
   --accent-soft: rgba(66, 212, 164, 0.12);
   --accent-glow: rgba(66, 212, 164, 0.4);
   --highlight: rgba(197, 240, 106, 0.22);
-
-  --portrait-a: #16302a;
-  --portrait-b: #222b16;
 
   --invert-bg: #18231e;
   --invert-ink: #f2f2f4;
@@ -402,35 +396,20 @@ code {
   width: min(100%, 420px);
   margin-bottom: 2.5rem;
 }
-.hero__visual::before {
-  content: "";
-  position: absolute;
-  top: -10%;
-  right: -12%;
-  z-index: -1;
-  width: 75%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--accent-glow), transparent 68%);
-  filter: blur(24px);
-  opacity: 0.55;
-}
-
+/* The photo is a transparent cut-out that sits straight on the page,
+   with no box behind it. Its bottom and right edges (where the photo is
+   cropped) fade into the page. */
 .portrait {
   position: relative;
   aspect-ratio: 1 / 1.08;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background:
-    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.55), transparent 45%),
-    linear-gradient(165deg, var(--portrait-a), var(--portrait-b));
-  box-shadow: var(--shadow-lg);
-}
-[data-theme="dark"] .portrait {
-  background:
-    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.06), transparent 45%),
-    linear-gradient(165deg, var(--portrait-a), var(--portrait-b));
+  -webkit-mask-image:
+    linear-gradient(to bottom, #000 80%, transparent 100%),
+    linear-gradient(to left, transparent 0, #000 10%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, #000 80%, transparent 100%),
+    linear-gradient(to left, transparent 0, #000 10%);
+  mask-composite: intersect;
 }
 .portrait img {
   position: absolute;
